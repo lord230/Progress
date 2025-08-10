@@ -1,0 +1,1846 @@
+{
+    "DBMS": [
+        {
+            "title": "DBMS | L-1 | Introduction | Vishvadeep Gothi",
+            "duration": "37m 46s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "DBMS | L-2 | Types of Databases and Architecture | Vishvadeep Gothi",
+            "duration": "1h 1m 38s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-4 | E - R Modeling | Vishvadeep Gothi",
+            "duration": "1h 7m 29s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-5 | Types of Attributes in E-R Model | Vishvadeep Gothi",
+            "duration": "47m 49s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-6 | Relational Model Introduction",
+            "duration": "1h 15m 10s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-7 | Functional dependency | Vishvadeep Gothi",
+            "duration": "1h 11m 37s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-8 | Finding Keys Using Functional Dependencies | Vishvadeep Gothi",
+            "duration": "1h 5m 41s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-9 | Normalization: Introduction, 1NF, 2NF | Vishvadeep Gothi",
+            "duration": "1h 14m 33s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-10 | Normalization | 3NF, BCNF | Vishvadeep Gothi",
+            "duration": "1h 6m 10s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-11 | Lossless & Dependency Preserving Decomposition | Vishvadeep Gothi",
+            "duration": "51m 11s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-12 | Normalization | Practice Questions | Vishvadeep Gothi",
+            "duration": "32m 41s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-13 | SQL: Introduction & Basics | Vishvadeep Gothi",
+            "duration": "44m 45s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-14 | SQL: Where Clause | Vishvadeep Gothi",
+            "duration": "58m 13s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-15 | SQL: Joins | Vishvadeep Gothi",
+            "duration": "48m 2s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-15 | SQL: WHERE Clause 2 | Vishvadeep Gothi",
+            "duration": "58m 57s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-16 | SQL: Joins Part 2 | Vishvadeep Gothi",
+            "duration": "53m 43s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-17 | SQL: Group by, Having, Set Operators | Vishvadeep Gothi",
+            "duration": "1h 1m 37s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-18 | SQL: Order By & Subquery | Vishvadeep Gothi",
+            "duration": "52m 45s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-19 | SQL: Subquery | Part 2 | Vishvadeep Gothi",
+            "duration": "1h 8m 1s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-20 | SQL: Subquery | Part 3 | Vishvadeep Gothi",
+            "duration": "55m 3s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-21 | SQL: Subquery | Part 4 | Vishvadeep Gothi",
+            "duration": "1h 2m 46s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-22 | Relational Algebra: Select, Project, Set, Cartesian | Vishvadeep",
+            "duration": "46m 13s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-23 | Relational Algebra: Joins and Rename Operator | Vishvadeep Gothi",
+            "duration": "1h 10m 57s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-24 | Relational Algebra: Division Operator & Questions | Vishvadeep Gothi",
+            "duration": "1h 4m 55s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-25 | Relational Algebra | Practice Questions | Vishvadeep Gothi",
+            "duration": "1h 13m 14s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-26 | E-R Model to Relational Database | Vishvadeep Gothi",
+            "duration": "1h 3m 35s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-27 | Transaction, Concurrency & RW Problems | Vishvadeep Gothi",
+            "duration": "1h 4m 37s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-28 | Serializable Schedules & Conflict Serializability | Vishvadeep Gothi",
+            "duration": "1h 1m 15s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-29 | Conflict & View Serializability | Vishvadeep Gothi",
+            "duration": "1h 5m 12s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-30 | View Serializability & Recoverability | Vishvadeep Gothi",
+            "duration": "1h 6m 44s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-31 | Locking Protocols: Shared & Exclusive | Vishvadeep Gothi",
+            "duration": "1h 3m 13s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-32 | 2 Phase Locking (2PL) Protocols | Vishvadeep Gothi",
+            "duration": "1h 1m 16s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-33 | Strict & Rigorous 2PL Protocols | Vishvadeep Gothi",
+            "duration": "48m 52s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-34 | Timestamp Based Algorithm | Vishvadeep Gothi",
+            "duration": "1h 9m 1s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-35 | Thomas Write Rule & Deadlock Prevention | Vishvadeep Gothi",
+            "duration": "41m 36s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-36 | Database Record Storage on Disk | Vishvadeep Gothi",
+            "duration": "1h 4m 15s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-37 | Indexing and Types of Indexing | Vishvadeep Gothi",
+            "duration": "53m 5s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-38 | B-Tree Introduction and Insertion | Vishvadeep Gothi",
+            "duration": "46m 56s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-39 | B-Tree Insertion and Node Order | Vishvadeep Gothi",
+            "duration": "1h 2m 16s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-40 | B-Tree Deletion | Vishvadeep Gothi",
+            "duration": "1h 9m 1s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-41 | B-Tree Practice Questions | Vishvadeep Gothi",
+            "duration": "1h 17m 38s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS | L-42 | B+ Tree Basics and Insertion | Vishvadeep Gothi",
+            "duration": "1h 23m 3s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS Practice Questions | Part 1 | Vishvadeep Gothi",
+            "duration": "1h 10m 25s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "DBMS Practice Questions | Part 2 | Vishvadeep Gothi",
+            "duration": "1h 3m 45s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "GATE 2023 | Special Surprise for Self Study Students | Vishvadeep Gothi",
+            "duration": "20m 51s",
+            "completed": false,
+            "date": null
+        }
+    ],
+    "Operating System": [
+        {
+            "title": "Operating system 01 | Introduction & background | CS & IT | GATE Crash Course",
+            "duration": "1h 37m 29s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 02 | Process Concept Program vs Process, State Diagrams, Schedules | GATE",
+            "duration": "1h 46m 15s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 03 | CPU Scheduling : FCFS, SJF, R.R | CS & IT | GATE Crash Course",
+            "duration": "1h 47m 49s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 04 | Synchronisation, Strict Alteration, Semaphores | CS & IT | GATE Crash Course",
+            "duration": "1h 44m 25s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 05 | Process Synchronization | CS & IT | GATE Crash Course",
+            "duration": "1h 39m 1s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 06 | Classical IPC Problems | CS & IT | GATE Crash Course",
+            "duration": "1h 35m 41s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 07 | Concurrency | CS & IT | GATE Crash Course",
+            "duration": "1h 40m 21s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 08 | Deadlocks:Nec Conditions, Prevention & Avoidance | CS & IT | GATE Crash Course",
+            "duration": "1h 38m 26s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 09 | Deadlocks: Continued | CS & IT | GATE Crash Course",
+            "duration": "1h 30m 25s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 10 | Memory Subsystem: Contiguous Allocation | CS & IT | GATE Crash Course",
+            "duration": "1h 35m 8s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating system 11 | Paging & Segmentation | CS & IT | GATE Crash Course",
+            "duration": "1h 33m 54s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating system 12 | Virtual Memory: Implementation & Performance | CS & IT | GATE Crash Course",
+            "duration": "1h 34m 9s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 13 | Virtual Memory: Continued | CS & IT | GATE Crash Course",
+            "duration": "1h 34m 31s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 14 | File System: Implementation & Issues | CS & IT | GATE Crash Course",
+            "duration": "1h 35m 15s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Operating System 15 | Disk Scheduling | CS & IT | GATE Crash Course",
+            "duration": "1h 25m 2s",
+            "completed": false,
+            "date": null
+        }
+    ],
+    "Computer Networks": [
+        {
+            "title": "Computer Networks 01 | Introduction to IP Addressing",
+            "duration": "1h 47m 58s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Computer Networks 02 | Classful Addressing",
+            "duration": "2h 23m 56s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Computer Networks 03 | Types of Communication",
+            "duration": "2h 20m 37s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Computer Networks 04 | Introduction to Subnetting",
+            "duration": "2h 17m 47s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Computer Networks 05 | Problem Solving on Subnetting (Part-1)",
+            "duration": "1h 50m 56s",
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Computer Networks 06 | Problem Solving on Subnetting Part-2",
+            "duration": "2h 17m 10s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 07 | Problem Solving on Subnetting part-3",
+            "duration": "2h 11m 58s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 08 | Classless Addressing",
+            "duration": "2h 15s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 09 | Classless Addressing (Part 2)",
+            "duration": "1h 27m 46s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 10 | Supernetting",
+            "duration": "2h 7m 9s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Supernetting in Classfull Addressing",
+            "duration": "3h 27m 1s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 11 | Types of Error & Hamming Distance",
+            "duration": "1h 29m 25s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 12 | CRC & Checksum",
+            "duration": "1h 38m 29s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 13 | Hamming Code",
+            "duration": "1h 30m 23s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 14 | Delay in Computer Network",
+            "duration": "1h 21m 20s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 15 | Stop & Wait Protocol",
+            "duration": "2h 2m 6s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 16 | Go Back-N Protocol",
+            "duration": "2h 21m 51s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 17 | Go Back-N Protocol - 02",
+            "duration": "2h 37m 10s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 18 | Selective Repeat Protocol",
+            "duration": "2h 30m 53s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 19 | IPv4 Header",
+            "duration": "2h 2m",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 20 | IPv4 Header (Part 2)",
+            "duration": "1h 56m 9s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 21 | Fragmentation in IPv4",
+            "duration": "2h 17m 25s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 22 | TCP Header & Wrap Around Time",
+            "duration": "1h 46m 37s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Networks 23 | Congestion Control in TCP",
+            "duration": "2h 19m 23s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Network 25 | UDP",
+            "duration": "1h 2m 13s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Network 24 | Congestion Control in TCP Part-2",
+            "duration": "38m 50s",
+            "completed": false,
+            "date": null
+        },
+        {
+            "title": "Computer Network 26 | TCP Vs UDP",
+            "duration": "27m 9s",
+            "completed": false,
+            "date": null
+        }
+    ],
+    "COA": [
+        {
+            "title": "Introduction of Computer System | L 1 | COA 2.0 | GATE 2023",
+            "duration": 3615,
+            "completed": true,
+            "date": "2025-08-01"
+        },
+        {
+            "title": "Floating Point Representation | L 2 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4717,
+            "completed": true,
+            "date": "2025-08-01"
+        },
+        {
+            "title": "IEEE-754 Floating Point Representation | L 3 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4057,
+            "completed": true,
+            "date": "2025-08-01"
+        },
+        {
+            "title": "Components of Computer System | L 4 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 2898,
+            "completed": true,
+            "date": "2025-08-02"
+        },
+        {
+            "title": "CPU Registers and Types of Architectures | L 5 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3396,
+            "completed": true,
+            "date": "2025-08-02"
+        },
+        {
+            "title": "What is Microoperations and Microprogramming? L 6 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3571,
+            "completed": true,
+            "date": "2025-08-02"
+        },
+        {
+            "title": "What is Instruction? L 7 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4129,
+            "completed": true,
+            "date": "2025-08-02"
+        },
+        {
+            "title": "Multiple Type Instruction Support | L 7 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4766,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "How Instructions are Generated and Executed? - L 8 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3655,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "What is Addressing Modes and Why Used? - L 10 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3786,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "Computable Addressing Modes | L 11 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4737,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "Questions on Addressing Modes | L 12 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 4063,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "Basics of CPU | L 13 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3310,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "How CPU is Designed and Works? - L 14 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 3868,
+            "completed": true,
+            "date": "2025-08-03"
+        },
+        {
+            "title": "Control Unit Organization: Hardwired Control Unit | L 15 | COA 2.0 | GATE 2022 #VishvadeepGothi",
+            "duration": 2650,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Control Unit Organization: Microprogrammed Control Unit | L 16 | COA 2.0 | GATE 2022",
+            "duration": 4265,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "CISC vs RICS and Little vs Big Endian | L 17 | COA 2.0 | GATE 2022",
+            "duration": 2939,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "IO Organization: Introduction, IO-Mapped IO and Memory - Mapped IO | L 18 | COA 2.0 | GATE 2022",
+            "duration": 3995,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Serial Asynchronous Transfer and Programmed IO | L 19 | COA 2.0 | GATE 2022",
+            "duration": 4009,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Interrupt IO And Types of Interrupts | L 20 | COA 2.0 | GATE 2022",
+            "duration": 4709,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "How DMA Works? | L 21 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4007,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Modes of DMA Transfer | L 22 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4596,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Memory Hierarchy and Representation | L 23 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4274,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Main Memory: RAM & ROM | L 24 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3444,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "RAM & ROM Chips with Chip Select | L 25 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3057,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Locality of Reference and Cache Memory | L 29 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4598,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | L 30 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4897,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Mapping: Direct Mapping Introduction | L 31 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4238,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Mapping: Direct Mapping Example and Questions | L 32 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3901,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Mapping: Cache Initialization and Dirty Bits | L 33 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3592,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Mapping: Set Associative and Fully Associative Mapping | L 34 | COA 2.0 | GATE 2022",
+            "duration": 3457,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Hardware Implementation of Cache Mappings | L 35 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4799,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Block Replacement and Policies | L 36 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4440,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Miss Penalty & Types of Cache Misses | L 37 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4238,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Multilevel Cache | L-38 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3725,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Practice Questions on Cache | L 39 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4214,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Practice Questions on Cache | Part-2 | L 40 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3855,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Practice Questions on Cache | Part-3 | L 41 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3793,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Magnetic Disk: Platter, Track, Sector, Access Time | L-42 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3964,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Magnetic Disk: Multiple Sector Acces, Disk Addressing | L43 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3700,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Magnetic Disk: Practice Questions | L-44 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3191,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Magnetic Disk: Practice Questions - 2 | L-45 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3665,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Pipeline Processing Introduction | L-46 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4183,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Magnetic Disk: Practice Questions - 3 | L-47 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3722,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Synchronous Pipeline | L-48 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3441,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Questions on Pipeline Processing | L-49 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3219,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Instruction Pipeline: Introduction | L-50 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4277,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Types of Instruction Pipeline Hazards | L - 51 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4363,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Data Hazard & Its Classification | Lec. - 52 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3801,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Non-Synchronized Pipeline & Questions | Lec. - 53 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4167,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Questions on CPI With Hazards | Lec. - 54 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3947,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Classical RISC Pipeline | Lec. - 55 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4025,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Non-Linear Pipeline | Lec. - 56 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4053,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "All Homework Questions (Part-1) | Lec. - 57 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3679,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "All Homework Questions (Part-2) | Lec. - 58 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 4412,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache: GATE 1990-2001 | L-1 | COA GATE PYQ | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3632,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache: GATE 2008 - 2011 | L - 4 | COA GATE PYQ | GATE 2022 | Vishvadeep Gothi",
+            "duration": 3975,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Locality of Reference and Cache Memory | Part-1 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 700,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Locality of Reference and Cache Memory | Part-2 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 600,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Locality of Reference and Cache Memory | Part-3 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 710,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Locality of Reference and Cache Memory | Part-4 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 759,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-1 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 850,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-3 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 716,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-4 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 788,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-5 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 780,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-6 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 700,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Cache Write: Write Through & Write Back | Part-7 | COA 2.0 | GATE 2022 | Vishvadeep Gothi",
+            "duration": 968,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "TOC": [
+        {
+            "title": "TOC 01 | Introductory to Theory of Computation | CSE & IT | Crash course",
+            "duration": 8167,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 02 | Regular Expressions | CSE & IT | GATE Crash Course",
+            "duration": 8757,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 03 | DFA & NFA | CS & IT | GATE Crash Course",
+            "duration": 8123,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 04 | Regular Languages Identification and Pumping Lemma | CS & IT | GATE Crash Course",
+            "duration": 7170,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 05 | Regular Grammars and CFGS | CS & IT | GATE Crash Course",
+            "duration": 3075,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 07 | Push Down Automata | CS & IT | GATE Crash Course",
+            "duration": 6407,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 06 | Closure Properties and FA with Output | CS & IT | GATE CRASH COURSE",
+            "duration": 4946,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 08 | CFLs and DCFLs | CS & IT | GATE Crash Course",
+            "duration": 6676,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 09 | Turing Machine | CS & IT | GATE Crash Course",
+            "duration": 2729,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "TOC 10 | Undecdability Concepts | CS & IT | GATE Crash Course",
+            "duration": 1597,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "Compiler Design": [
+        {
+            "title": "Compiler Design 01 | Lexical Analysis | CS & IT | GATE 2024 FastTrack Batch",
+            "duration": 5047,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Compiler Design 02 | Top-Down Parsing | CS & IT | GATE 2024 FastTrack Batch",
+            "duration": 8525,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Compiler Design 03 | Bottom-Up Parsing | CS & IT | GATE 2024 FastTrack Batch",
+            "duration": 9491,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Compiler Design 04 | Syntax Directed Translations | CS & IT | GATE 2024 FastTrack Batch",
+            "duration": 5624,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Compiler Design 05 | Intermediate Code and Code Optimization | CS & IT | GATE 2024 FastTrack Batch",
+            "duration": 7117,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "Digital Electronics": [
+        {
+            "title": "Digital Electronics 01 | LOGIC GATE- NOT, AND, OR, NAND || ECE, EE, CSE & IT || GATE Crash Course",
+            "duration": 9370,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 02 | LOGIC GATE - NOR, XOR, XNOR GATE | ECE,EE ,CSE & IT | GATE Crash Course",
+            "duration": 10105,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 03 | Complete K-Map in 2.5 Hrs | ECE, EE, CSE & IT, IN | GATE Crash Course",
+            "duration": 11075,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 04 | Combinational Circuit- Multiplexer | ECE, EE, CSE & IT | GATE Crash Course",
+            "duration": 9861,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 05 | Combinational Circuit | ECE, EE, CSE & IT | GATE Crash Course",
+            "duration": 9199,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 06 | Combinational Circuit- Parallel Adder | ECE, EE, CSE & IT",
+            "duration": 9971,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 07 | Sequential Circuit - Latches, SR Flip Flop | ECE, EE, CSE & IT",
+            "duration": 9276,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 08 | Sequential Circuit - D, T Flip Flop and Designing Of Flip Flops | GATE",
+            "duration": 8961,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 09 | Asynchronous Counter | ECE, EE, CSE & IT | GATE Crash Course",
+            "duration": 11031,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 10 | Complete Synchronous Counter in 2 Hour | ECE, EE, CS IT | GATE Crash Course",
+            "duration": 9997,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 11 | Number System | ECE, EE, CS & IT | GATE Crash Course",
+            "duration": 10451,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 12 | Complete Digital Electronics in 2 Hours | ECE, EE, CSE & IT",
+            "duration": 8706,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 13 | ADC & DAC | ECE, EE, CSE & IT | GATE Crash Course",
+            "duration": 8431,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 14 | DAC & CMOS Implementation of Logics | ECE, EE, CSE & IT | GATE Crash Course",
+            "duration": 9156,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 15 | 51 Most Expected Questions of Digital Electronics - 1 | ECE, EE, CSE & IT",
+            "duration": 4135,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 16 | 51 Most Expected Questions of Digital Electronics Part 2 | ECE,EE",
+            "duration": 4561,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Digital Electronics 17 | Delay and State Machine | ECE | GATE Crash Course",
+            "duration": 4341,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "General Aptitude": [
+        {
+            "title": "General Aptitude 12 | Coding Decoding & Direction | All Branches | GATE 2025 Series",
+            "duration": 4687,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 11 | Blood Relations | All Branches | GATE 2025 Series",
+            "duration": 4770,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 10 | Interest | All Branches | GATE 2025 Series",
+            "duration": 5700,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 09 | Geometry | All Branches | GATE 2025 Series",
+            "duration": 3966,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 08 | Mensuration 3D | All Branches | GATE 2025 Series",
+            "duration": 4728,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 07 | Mensuration 2D | All Branches | GATE 2025 Series",
+            "duration": 4648,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 06 | Square Root & Algebra | All Branches | GATE 2025 Series",
+            "duration": 3171,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 05 | Calendars | All Branches | GATE 2025 Series",
+            "duration": 7416,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 04 | Profit & Loss | All Branches | GATE 2025 Series",
+            "duration": 6121,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 03 | Percentage | All Branches | GATE 2025 Series",
+            "duration": 5905,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 02 | Average and Ages | All Branches | GATE 2025 Series",
+            "duration": 6553,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "General Aptitude 01 | Clocks | All Branches | GATE 2025 Series",
+            "duration": 6472,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "DSA": [
+        {
+            "title": "Why study Data Structures and Algorithms | Data Structures and Algorithms | Gate Applied Course",
+            "duration": 1152,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Sorting & Searching: why bother with these simple tasks? | Data Structure & Algorithms | Part-2",
+            "duration": 1017,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Satellite data and keys | Insertion sort | Data Structures and Algorithms | Part-3 | Applied course",
+            "duration": 623,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Why does asymptotic analysis matter in the real world?",
+            "duration": 926,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem: Polynomials",
+            "duration": 1052,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem: n n0 case",
+            "duration": 307,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 1: Big O, Theta, Omega Notation",
+            "duration": 367,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 2: : Big O, Theta, Omega Notation",
+            "duration": 573,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 3: Big O, Theta, Omega Notation",
+            "duration": 736,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 4: : Big O, Theta, Omega Notation",
+            "duration": 530,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 5: : Big O, Theta, Omega Notation",
+            "duration": 283,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 6: : Big O, Theta, Omega Notation",
+            "duration": 391,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2006 | Big O, Theta, Omega notation | Data Structure & Algorithm | Gate Appliedcourse",
+            "duration": 385,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Why learn another sorting algorithm? | Merge Sort | Data Structure & Algorithm | Gate Appliedcourse",
+            "duration": 363,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "How it works: Intuition | Merge Sort | Data Structure & Algorithm | Appliedcourse",
+            "duration": 1005,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Pseudo Code | Merge Sort | Data Structure & Algorithm | Appliedcourse",
+            "duration": 1147,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Analyzing time & space complexity | Merge Sort | Data Structure & Algorithm | Appliedcourse",
+            "duration": 1213,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Recursion tree method: intuition | Merge Sort | Data Structure & Algorithm | Appliedroots",
+            "duration": 749,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "External Merge-Sort | Merge Sort | Data Structure | Appliedroots",
+            "duration": 1464,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 1: Merge Sort",
+            "duration": 267,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved problem 2: Merge Sort",
+            "duration": 242,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 3: Merge Sort",
+            "duration": 245,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Recursion tree method | Solving Recurrences | Data Structure & Algorithm | Gate Applied Course",
+            "duration": 855,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Master theorem | Solving Recurrences | Data Structure & Algorithm | GATE APPLIED COURSE",
+            "duration": 1246,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Extended Master Theorem | Solving Recurrences | Data Structure & Algorithm | Gate Appliedcourse",
+            "duration": 544,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Inadmissible cases & Shortcuts | Solving Recurrences|Data Structure & Algorithm | Gate Appliedcourse",
+            "duration": 375,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Substitution method | Solving Recurrences | Data Structure & Algorithm | Appliedroots",
+            "duration": 908,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Factorial: Time and Space complexity | Recursion in programming| DS & Algorithm | Gate Appliedcourse",
+            "duration": 1274,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Recursion vs iteration | DS & Algorithm | Gate Appliedcourse",
+            "duration": 420,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Tail recursion/Tail-Call Optimization | Recursion in programming |DS & Algorithm| Gate Appliedcourse",
+            "duration": 844,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2011 | Solved Problems | Data Structures & Algorithms | GateAppliedcourse",
+            "duration": 193,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Fibonacci: Time Complexity | Solved Problems | GateAppliedcourse",
+            "duration": 423,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2007 | Solved Problems | Gate Appliedcourse",
+            "duration": 381,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 7: : Big O, Theta, Omega Notation",
+            "duration": 403,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Shortcut + GATE 2004 | Solved Problems | GateAppliedcourse",
+            "duration": 317,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2009 | Solved Problems | Gate Appliedcourse",
+            "duration": 165,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2008 | Solved Problems | Gate Appliedcourse",
+            "duration": 222,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2005 | Solved Problems | GateAppliedcourse",
+            "duration": 214,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2003 | Solved Problems | GateAppliedcourse",
+            "duration": 452,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Bubble Sort | How it works: intuition + code | Appliedcourse",
+            "duration": 1270,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Space and time complexity | Bubble Sort | Appliedcourse",
+            "duration": 540,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "When to use Bubble sort | Appliedcourse",
+            "duration": 266,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2000 | Bubble sort | GateAppliedcourse",
+            "duration": 503,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem: Bubble Sort | Appliedcourse",
+            "duration": 155,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Why do we need another sorting algorithm? | Quick Sort | Appliedcourse",
+            "duration": 269,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "How it works: intuition | Quick sort | Appliedcourse",
+            "duration": 727,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Partitioning | Quick Sort | Appliedcourse",
+            "duration": 858,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Quick sort by recursion | Quick Sort | Appliedcourse",
+            "duration": 543,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Time complexity: Best and Worst cases | Quick Sort | Appliedcourse",
+            "duration": 940,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Randomized quick sort and amortized analysis | Quick Sort | Appliedcourse",
+            "duration": 478,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem1: Quick Sort | Appliedcourse",
+            "duration": 197,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved problem 2: Quick Sort | Appliedcourse",
+            "duration": 186,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 3 | Quick Sort | Appliedcourse",
+            "duration": 244,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 4: Quicksort | Appliedcourse",
+            "duration": 101,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 6: Quick Sort | Appliedcourse",
+            "duration": 103,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 6: Quick Sort | Appliedcourse",
+            "duration": 143,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "How it works: intuition + code | Selection Sort | Appliedcourse",
+            "duration": 617,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Space and time complexity | Selection Sort | Appliedcourse",
+            "duration": 378,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "When to use Selection sort? | Selection sort | Appliedcourse",
+            "duration": 259,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 1 | Selection Sort | Appliedcourse",
+            "duration": 39,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 2 | Selection Sort | Appliedcourse",
+            "duration": 41,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 3| Selection Sort | Appliedcourse",
+            "duration": 41,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 4| Selection Sort | Appliedcourse",
+            "duration": 174,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Lower bounds on worst case of comparison sorting | Linear Time Sorting | Appliedcourse",
+            "duration": 1959,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Counting sort: intuition + code | Linear Time Sorting | Appliedcourse",
+            "duration": 1123,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Space and time complexity | Linear Time Sorting | DS & Algorithm | Appliedcourse",
+            "duration": 216,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Radix Sort | Linear Time Sorting | DS & Algorithm | Appliedcourse",
+            "duration": 364,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Where to use which sorting algorithm? | Linear Time Sorting | DS & Algorithms | Appliedcourse",
+            "duration": 430,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "GATE 2004 | Linear Time Sorting | DS & Algorithms | GateAppliedcourse",
+            "duration": 66,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 1 | Linear Time Sorting | DS & Algorithms | Appliedcourse",
+            "duration": 344,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "What are Data Structures? | Appliedcourse",
+            "duration": 695,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Where do arrays fail? | Data Structures: Introduction | DS & Algorithms | Appliedcourse",
+            "duration": 693,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Structure & memory organization | Singly Linked List | Appliedcourse",
+            "duration": 1104,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Code for node | Singly Linked List | Appliedcourse",
+            "duration": 219,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Insertion | Singly Linked List | Appliedcourse",
+            "duration": 1123,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Delete | Singly Linked List | Appliedcourse",
+            "duration": 745,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Traversal & Search | Singly Linked List | Appliedcourse",
+            "duration": 541,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Drawbacks | Singly Linked List | Appliedcourse",
+            "duration": 589,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 1: Singly Linked List | Appliedcourse",
+            "duration": 121,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Solved Problem 2: Singly Linked List | Appliedcourse",
+            "duration": 307,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Motivation for DLL | Doubly Linked List | Appliedcourse",
+            "duration": 511,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Structure & memory organization | Doubly Linked List | Appliedcourse",
+            "duration": 358,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Motivation: Why we need them | Stacks | Appliedcourse",
+            "duration": 719,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Motivation: Why we need them | Stacks | Appliedcourse",
+            "duration": 719,
+            "completed": false,
+            "date": ""
+        }
+    ],
+    "Discrete Mathematics": [
+        {
+            "title": "Discrete Mathematics 01 | Graph Theory - Basics of Graphs | CS & IT | GATE 2024 Series YT",
+            "duration": 4758,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 02 | Graph Theory - Types of Graphs | CS & IT | GATE 2024 Series YT",
+            "duration": 5105,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 03 | Graph Theory - Connectivity in Graphs Part 1 | CS & IT | GATE 2024 Series",
+            "duration": 3324,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 04 | Graph Theory - Connectivity in Graphs Part-2 | CS & IT | GATE 2024 Series",
+            "duration": 2961,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 05 | Graph Theory - Advance Topics in Graphs part 1 | CS & IT |GATE 2024 Series",
+            "duration": 3666,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 06 | Advance Topics in Graphs part 2 | CS & IT | GATE 2024 Series YT",
+            "duration": 3268,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 07 | Logic - Propositional logic | CS & IT | GATE 2024 Series YT",
+            "duration": 3285,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 08 | Logic Inference Rule | CS & IT | GATE 2024 Series YT",
+            "duration": 2955,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 09 | Logic - Predicate logic | CS & IT | GATE 2024 Series YT",
+            "duration": 3010,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 10 | Logic - Quantifier Part 1 | CS & IT | GATE 2024 Series YT",
+            "duration": 2671,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 11 | Logic - Quantifier Part-2 | CS & IT | GATE 2024 Series YT",
+            "duration": 2425,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 12 | Set Theory - Basics Of Set Theory | CS & IT | GATE 2024 Series YT",
+            "duration": 2738,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 13 | Set Theory - Functions And Its Types | CS & IT | GATE 2024 Series YT",
+            "duration": 3342,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 14 | Set Theory - Relations Part 1 | CS & IT | GATE 2024 Series YT",
+            "duration": 3201,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 15 | Set Theory - Relations Part 2 | CS & IT | GATE 2024 Series YT",
+            "duration": 2951,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 16 | Set theory - Group Theory | CS & IT | GATE 2024 Series YT",
+            "duration": 3658,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 17 | Combinatorics - Basics of Counting | CS & IT | GATE 2024 Series YT",
+            "duration": 2693,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 18 | Combinatorics - Combination With Repetition | CS & IT | GATE 2024 Series",
+            "duration": 2679,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 19 | Combinatorics - Inclusion Exclusion / Derangement | CS & IT | GATE 2024",
+            "duration": 2165,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 20 | Combinatorics - Pigeonhole principle | CS & IT | GATE 2024",
+            "duration": 3201,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 21 | Combinatorics - Generating Function | CS & IT | GATE 2024 Series YT",
+            "duration": 3258,
+            "completed": false,
+            "date": ""
+        },
+        {
+            "title": "Discrete Mathematics 22 | Combinatorics - Recurrence Relation | CS & IT | GATE 2024 Series YT",
+            "duration": 2503,
+            "completed": false,
+            "date": ""
+        }
+    ]
+}
